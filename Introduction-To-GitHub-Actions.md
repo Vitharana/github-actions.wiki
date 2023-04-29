@@ -13,7 +13,7 @@ Github : platform for open source projects
 
 Github allows users to make issues so that the contributors could fix them,
 once they are done they will make a pull request
-
+![Github Work Flow](https://github.com/Vitharana/github-actions/blob/main/Images/Github%20work%20flow.png)
 
 
 
