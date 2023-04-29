@@ -24,3 +24,5 @@ Following diagram shows the action that happens when the code is updated to fix 
  ![](https://github.com/Vitharana/github-actions/blob/main/Images/Picture2.svg)
 
 ## What is GitHub Actions
+This  a tool available in github platform to automate the workflow as much as possible until the point that is close to the deployment when some
+**change** occurs in the github repository, these **changes** are called called **github events** 
