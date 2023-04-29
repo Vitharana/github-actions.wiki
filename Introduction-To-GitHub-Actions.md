@@ -39,4 +39,10 @@ This  a tool available in github platform to automate the workflow as much as po
 
 Example of such a task that the programmers have to take care is shown as follows
 
-[[https://github.com/Vitharana/github-actions/blob/main/Images/Picture4.svg|width=500px]]
+[[https://github.com/Vitharana/github-actions/blob/main/Images/Picture4.svg|width=200px]]
+
+## CI /CD With Github Actions
+
+The most common work flow for a repository can be simply expressed as follows
+
+[[https://github.com/Vitharana/github-actions/blob/main/Images/Picture6.svg|width=300px]]
