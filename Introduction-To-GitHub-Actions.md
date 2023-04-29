@@ -16,9 +16,11 @@ once they are done they will make a pull request
 
 ![Github Work Flow](https://github.com/Vitharana/github-actions/blob/main/Images/Github%20work%20flow.png)
 
-
+This is an example of a typical workflow and what happens when a change to the code had occurred
+ 
 Next after such correction there would be a requirement to build the apps and redeploy the working applications
 
 Following diagram shows the action that happens when the code is updated to fix a bug
  ![](https://github.com/Vitharana/github-actions/blob/main/Images/Picture2.svg)
 
+## What is GitHub Actions
