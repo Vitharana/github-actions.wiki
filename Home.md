@@ -4,7 +4,13 @@ Welcome to the github-actions wiki!
 GitHub Actions is a platform to automate developer workflows
 [Video](https://www.youtube.com/watch?v=R8_veQiYBjI)
 
+## What are workflows?
+Github : platform for open source projects
+* It has a lot of developers 
+* The codes are publicly available
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/R8_veQiYBjI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+Github allows users to make issues so that the contributors could fix them,
+once they are done they will make a pull request
 
-_## What are workflows?_
+ 
+
