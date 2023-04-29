@@ -27,8 +27,15 @@ Following diagram shows the action that happens when the code is updated to fix 
 This  a tool available in github platform to automate the workflow as much as possible until the point that is close to the deployment when some
 **change** occurs in the github repository, these **changes** are called called **github events** 
 
-```
-function test() {
-  console.log("notice the blank line before this function?");
-}
-```
+**Some github events are:**
+* Issues
+* Pull requests
+* New contributors joining the project
+* Merging pull requests to the master branch
+
+## How will github actions automate these workflows?
+1. Listen to events
+2. Trigger some predefined workflow
+
+Example of such a task that the programmers have to take care is shown as follows
+![](https://github.com/Vitharana/github-actions/blob/main/Images/Picture4.svg|width=100)
