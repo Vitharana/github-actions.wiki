@@ -38,4 +38,5 @@ This  a tool available in github platform to automate the workflow as much as po
 2. Trigger some predefined workflow
 
 Example of such a task that the programmers have to take care is shown as follows
-![](https://github.com/Vitharana/github-actions/blob/main/Images/Picture4.svg|width=100)
+
+[[https://github.com/Vitharana/github-actions/blob/main/Images/Picture4.svg|width=500px]]
