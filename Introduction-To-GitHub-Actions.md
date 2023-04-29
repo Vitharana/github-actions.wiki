@@ -26,3 +26,9 @@ Following diagram shows the action that happens when the code is updated to fix 
 ## What is GitHub Actions
 This  a tool available in github platform to automate the workflow as much as possible until the point that is close to the deployment when some
 **change** occurs in the github repository, these **changes** are called called **github events** 
+
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
