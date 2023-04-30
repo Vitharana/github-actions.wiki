@@ -56,3 +56,7 @@ CI/CD  in github actions provides an environment to connect different tools & de
 Once you select a template you can from there onwards automate the workflow
 
 [[https://github.com/Vitharana/github-actions/blob/main/Images/Picture5.png|width=800px]]
+
+once you select a template a workflow can be created based on your need, you can use predefined actions that are already available to accomplish 
+different tasks. These predefined actions are github repositories which can be seen at the following link,
+[Github actions](github.com/actions)
