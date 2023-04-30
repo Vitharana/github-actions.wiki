@@ -58,6 +58,33 @@ Once you select a template you can from there onwards automate the workflow
 [[https://github.com/Vitharana/github-actions/blob/main/Images/Picture5.png|width=800px]]
 
 once you select a template a workflow can be created based on your need, you can use predefined actions that are already available to accomplish 
-different tasks. These predefined actions are github repositories which can be seen at the following link,
+different tasks. These predefined actions are github repositories which can be seen at the following link:
 
 [Github actions](https://github.com/actions)
+
+Inside an actions repository you can find a file with the name "action.yml" where the logic will defined
+
+## Workflow file format
+When you open the template you will see some of the things that I include as follows
+```
+name:
+on:
+jobs:
+```
+**name**
+This is optional to de defined, it used as an identifier for the workflow
+
+**on**
+This is required to be defined, here the events to trigger actions are defined
+
+**jobs**
+This is required to be defined, these are the **steps** that should be executed according to the defined events
+
+**steps**
+This contains an attribute called **uses:** which includes the action to be performed we can use the predefined actions available in github repositories
+
+```
+uses:actions\checkout@v2
+```
+
+You may have noticed that the above has '@v2' it denotes the version of the respective action that we are using
