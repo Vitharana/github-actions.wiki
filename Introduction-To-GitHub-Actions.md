@@ -88,3 +88,98 @@ uses:actions\checkout@v2
 ```
 
 You may have noticed that the above has '@v2' it denotes the version of the respective action that we are using
+
+## Example workflow file 
+
+```
+# This workflow will install Python dependencies, run tests and lint with a single version of Python
+# For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-python
+
+name: Python application
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v3
+    - name: Set up Python 3.10
+      uses: actions/setup-python@v3
+      with:
+        python-version: "3.10"
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install flake8 pytest
+        if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+    - name: Lint with flake8
+      run: |
+        # stop the build if there are Python syntax errors or undefined names
+        flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics
+        # exit-zero treats all errors as warnings. The GitHub editor is 127 chars wide
+        flake8 . --count --exit-zero --max-complexity=10 --max-line-length=127 --statistics
+    - name: Test with pytest
+      run: |
+        pytest
+```
+
+In the above sample code we can see selection like :
+```
+steps:
+-uses:
+```
+This is an attribute to use an action
+
+To run some commands like linux commands, the following attribute with **run:** is used
+```
+run:
+```
+
+The following workflow file is to be triggered when some change happens to the repository for example when a pull request is made,
+when the workflow is executed its details can be vied within the github console to know more details.
+
+## Where does all this happen ?
+The execution of the logic happens on github servers, each job will run in a fresh virtual environment.
+The jobs are executed in parallel, but in some situation we may want to wait until some jobs are executed specially when we want some thing to get published.in such situations the workflow file could be set with the following attributes:
+
+```
+publish:
+ needs:build
+```
+
+under the jobs: attribute we can specify the platform that we run the code,
+```
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+```
+There are even attributes to run on multiply operating systems as well which involves attributes like,
+```
+strategy:
+matrix:
+os:
+```
+
+## The use of secret variables
+some services on the internet we might require the login details, as we cannot include them open to the public these variables have to be stored as secrets not visible to the public this can be done by going to the settings -> secrets 
+here we can create secret variables such as user names and passwords
+
+These variables can be used within our workflow file by using the following format:
+```
+username:${{secrets.my_user_name}}
+password:${{secrets.my_passwords}}
+```
+
+I have included my hand written note it has some extra details as well using java, docker:
+[Hand written note](https://github.com/Vitharana/github-actions/blob/main/Note_GitHub_Actions.pdf)
