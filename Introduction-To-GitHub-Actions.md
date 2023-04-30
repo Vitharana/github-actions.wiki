@@ -46,3 +46,11 @@ Example of such a task that the programmers have to take care is shown as follow
 The most common work flow for a repository can be simply expressed as follows
 
 [[https://github.com/Vitharana/github-actions/blob/main/Images/Picture6.svg|width=300px]]
+
+CI/CD  in github actions provides an environment to connect different tools & deploy the apps without the requirement for the user to install libraries and plugins
+
+## Steps
+1. Push the locaal code to a github repository
+2. In the actions tab available in github click it and use a template that matches your requirement
+
+Once you select a template yoou can from there onwards automate the workflow
