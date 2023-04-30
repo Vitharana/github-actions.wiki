@@ -54,4 +54,5 @@ CI/CD  in github actions provides an environment to connect different tools & de
 2. In the actions tab available in github click it and use a template that matches your requirement
 
 Once you select a template you can from there onwards automate the workflow
-![](https://github.com/Vitharana/github-actions/blob/main/Images/Picture5.png|width=500px])
+
+[[https://github.com/Vitharana/github-actions/blob/main/Images/Picture5.png|width=800px]]
